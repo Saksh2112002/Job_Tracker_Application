@@ -1,0 +1,158 @@
+.edit-page {
+    min-height: calc(100vh - 70px);
+
+    background: #111827;
+
+    padding: 40px 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.edit-card {
+    width: 100%;
+    max-width: 500px;
+
+    background: #ffffff;
+
+    padding: 25px;
+
+    border-radius: 12px;
+
+    border: 1px solid #374151;
+
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+}
+
+.edit-card h1 {
+    margin: 0 0 22px;
+
+    color: #111827;
+
+    font-size: 24px;
+
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #374151;
+
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+
+    padding: 10px 11px;
+
+    border: 1px solid #d1d5db;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+
+    outline: none;
+
+    box-sizing: border-box;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: #2563eb;
+
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+.form-group textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.form-buttons {
+    display: flex;
+
+    gap: 10px;
+
+    margin-top: 22px;
+}
+
+.update-button,
+.cancel-button {
+    padding: 10px 16px;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+.update-button {
+    flex: 1;
+
+    border: none;
+
+    background: #2563eb;
+
+    color: white;
+}
+
+.update-button:hover {
+    background: #1d4ed8;
+}
+
+.cancel-button {
+    border: 1px solid #d1d5db;
+
+    background: white;
+
+    color: #374151;
+}
+
+.cancel-button:hover {
+    background: #f3f4f6;
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .edit-page {
+        padding: 25px 15px;
+    }
+
+    .edit-card {
+        max-width: 100%;
+
+        padding: 20px;
+    }
+
+    .edit-card h1 {
+        font-size: 22px;
+    }
+
+    .form-buttons {
+        flex-direction: column;
+    }
+
+    .update-button,
+    .cancel-button {
+        width: 100%;
+    }
+}
