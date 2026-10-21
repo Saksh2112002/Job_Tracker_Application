@@ -21,48 +21,18 @@ function App() {
           <Suspense fallback={<div>Loading.....</div>}>
             <Routes>
 
-                <Route path="/" element={<Dashboard />} />
-
+                <Route path="/" element={<Dashboard/>}/>
                 <Route path="/login" element={<Login />} />
-
                 <Route path="/register" element={<Register />} />
-
                 <Route path="/dashboard" element={<Dashboard />} />
+                <Route path="/applications" element={<Applications />} />
+                <Route path="/applications/add" element={<AddApplication/>} />
+                <Route path="/applications/:id" element={<ApplicationDetails/>} />
+                <Route path="/applications/edit/:id" element={<EditApplication/>} />
+                <Route path="/profile" element={<Profile/>} />
+                <Route path="/settings" element={<Settings/>} />
+                <Route path="*" element={<NotFound/>} />
 
-                <Route
-                    path="/applications"
-                    element={<Applications />}
-                />
-
-                <Route
-                    path="/applications/add"
-                    element={<AddApplication />}
-                />
-
-                <Route
-                    path="/applications/:id"
-                    element={<ApplicationDetails />}
-                />
-
-                <Route
-                    path="/applications/edit/:id"
-                    element={<EditApplication />}
-                />
-
-                <Route
-                    path="/profile"
-                    element={<Profile />}
-                />
-
-                <Route
-                    path="/settings"
-                    element={<Settings />}
-                />
-
-                <Route
-                    path="*"
-                    element={<NotFound />}
-                />
 
             </Routes>
             </Suspense>
